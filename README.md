@@ -2,6 +2,8 @@
 
 A video analysis skill for [Claude Code](https://claude.ai/claude-code) that extracts frames, detects scene changes, transcribes audio, and dispatches parallel subagents for visual and audio analysis.
 
+[Try it online](https://socialistic.ai/video-analyzer-skill-321552?utm_source=github_readme&utm_campaign=koc_skill_creator&utm_content=hyperlink)
+
 Follows the [Agent Skills](https://agentskills.io) open standard.
 
 ## Features
